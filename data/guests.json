@@ -1,0 +1,20 @@
+[
+  {
+    "guest_id": 1,
+    "first_name": "Валерия",
+    "last_name": "Жилкина",
+    "email": "яр",
+    "phone": "8888888",
+    "passport_number": "88888888",
+    "created_at": "2026-01-14 12:24:19"
+  },
+  {
+    "guest_id": 2,
+    "first_name": "Андрей",
+    "last_name": "Южанин",
+    "email": "аоаооаоаоа",
+    "phone": "666666",
+    "passport_number": "423535353",
+    "created_at": "2026-01-14 12:26:41"
+  }
+]
